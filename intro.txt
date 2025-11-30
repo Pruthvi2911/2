@@ -1,1 +1,2 @@
 hi im pruthvi
+hobbies 1 2 3
